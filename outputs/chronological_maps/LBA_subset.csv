@@ -1,0 +1,107 @@
+Catalogue Number,Municipality,Site category,Feature_find category 1,Feature_find category 2,LV95X,LV94Y,Longitude,Latitude,EBA,MBA,LBA,LV95_valid,Map category,Burial structure or feature (original),Chronological subset
+198,Müntschemier,burial(s),cremation,bronze object(s),2579150.0,1204630.0,7.164532075,46.99240014,EBA,MBA,LBA,True,Cremation burial,cremation,LBA
+199,Worb,burial(s),cremation,bronze object(s),2609135.0,1197640.0,7.558583736,46.92979226,,,LBA,True,Cremation burial,cremation,LBA
+200,Wangen an der Aare,burial(s),cremation,bronze object(s),2616875.0,1231175.0,7.661462792,47.2312854,,,LBA,True,Cremation burial,cremation,LBA
+201,Ersigen,burial(s),cremation,bronze object(s),2612150.0,1218375.0,7.59872601,47.11625618,,,LBA,True,Cremation burial,cremation,LBA
+202,Jegenstorf,burial(s),cremation,bronze object(s),2605225.0,1210880.0,7.507392241,47.04892931,,,LBA,True,Cremation burial,cremation,LBA
+203,Belp,burial(s),cremation,bronze object(s),2605880.0,1193440.0,7.515789026,46.89204876,,,LBA,True,Cremation burial,cremation,LBA
+204,Wiedlisbach,burial(s),cremation,ceramic sherd(s),2615900.0,1233500.0,7.648669797,47.25222186,,,LBA,True,Cremation burial,cremation,LBA
+205,Pieterlen,burial(s),cremation,ceramic sherd(s),2593350.0,1224225.0,7.350917372,47.16895193,,,LBA,True,Cremation burial,cremation,LBA
+206,Koppigen,burial(s),cremation,Urn(s) with grave goods,2611100.0,1220050.0,7.584931457,47.13134088,,,LBA,True,Cremation burial,cremation,LBA
+207,Koppigen,burial(s),cremation,Urn(s) with grave goods,2611270.0,1220580.0,7.587185267,47.13610528,,,LBA,True,Cremation burial,cremation,LBA
+208,Thun,burial(s),cremation,Urn(s) with grave goods,2613450.0,1176940.0,7.614636603,46.74351645,,,LBA,True,Cremation burial,cremation,LBA
+209,Belp,burial(s),inhumation,armring(s),2603300.0,1194000.0,7.481939034,46.89710365,,,LBA,True,Inhumation burial,inhumation,LBA
+216,Muri,burial(s),inhumation,bronze object(s),2606040.0,1197900.0,7.51794699,46.93216605,EBA,MBA,LBA,True,Inhumation burial,inhumation,LBA
+219,Bern,burial(s),inhumation,bronze object(s),2600650.0,1198700.0,7.447169246,46.93938878,,,LBA,True,Inhumation burial,inhumation,LBA
+220,Sutz-Lattrigen,burial(s),inhumation,bronze object(s),2582800.0,1216190.0,7.212074653,47.09648716,,,LBA,True,Inhumation burial,inhumation,LBA
+222,Spiez,burial(s),inhumation,necklace(s),2617000.0,1172000.0,7.660907569,46.69899829,EBA,MBA,LBA,True,Inhumation burial,inhumation,LBA
+224,Ins,burial(s),burial moand,burial place(s),2574450.0,1207150.0,7.102602937,47.01490257,EBA,MBA,LBA,True,Other or unspecified burial,burial moand,LBA
+225,Arch,burial(s),burial moand,burial place(s),2600175.0,1222475.0,7.44093633,47.15324525,EBA,MBA,LBA,True,Other or unspecified burial,burial moand,LBA
+233,Spiez,burial(s),numerous inhumations,bronze object(s),2620200.0,1169450.0,7.702634611,46.67597097,EBA,MBA,LBA,True,Inhumation burial,numerous inhumations,LBA
+235,Frauenkappelen,burial(s),numerous inhumations,bronze object(s),2590190.0,1199370.0,7.309780901,46.94534222,,,LBA,True,Inhumation burial,numerous inhumations,LBA
+236,Thun,burial(s),skeletonfande and urnnreste,bone(s),2614960.0,1178340.0,7.634441224,46.75607798,,,LBA,True,Other or unspecified burial,skeletonfande and urnnreste,LBA
+237,Oberbipp,burial(s),stone setting,armring(s),2618300.0,1234075.0,7.680397508,47.25733178,,,LBA,True,Other or unspecified burial,stone setting,LBA
+238,Oberwil im Simmental,settlement(s),rock shelter_cave,ceramic sherd(s) and bronze object(s),2601270.0,1168760.0,7.455233367,46.67006674,,MBA,LBA,True,Settlement,,LBA
+239,Boltigen,settlement(s),rock shelter_cave,ceramic sherd(s),2594620.0,1164290.0,7.368386079,46.62983557,,,LBA,True,Settlement,,LBA
+241,Oberwil im Simmental,settlement(s),rock shelter_cave,cultural layer(s) _ occupation layer(s),2601128.0,1168680.0,7.453377566,46.66934734,,,LBA,True,Settlement,,LBA
+242,Spiez,settlement(s),hill-top settlement,ceramic sherd(s),2619900.0,1170100.0,7.698741967,46.681827,EBA,MBA,LBA,True,Settlement,,LBA
+243,Niederbipp,settlement(s),hill-top settlement,ceramic sherd(s),2619240.0,1237290.0,7.692953502,47.2862224,,,LBA,True,Settlement,,LBA
+244,Spiez,settlement(s),hill-top settlement,post-hole(s),2619630.0,1170000.0,7.69520867,46.68093543,EBA,MBA,LBA,True,Settlement,,LBA
+245,Kehrsatz,settlement(s),dryland sits,building layout,2602030.0,1196300.0,7.465282812,46.91779765,,MBA,LBA,True,Settlement,,LBA
+246,Köniz,settlement(s),dryland sits,building layout,2601751.0,1196704.0,7.461621596,46.92143249,,MBA,LBA,True,Settlement,,LBA
+248,Meikirch,settlement(s),dryland sits,pit(s),2594149.0,1206507.0,7.361688082,47.00958757,,MBA,LBA,True,Settlement,,LBA
+249,Pieterlen,settlement(s),dryland sits,pit(s) _ ceramic sherd(s),2593350.0,1224225.0,7.350917372,47.16895193,EBA,MBA,LBA,True,Settlement,,LBA
+250,Attiswil,settlement(s),dryland sits,ceramic sherd(s),2612710.0,1233000.0,7.606515224,47.24779339,,,LBA,True,Settlement,,LBA
+251,Twann-Tüscherz,settlement(s),dryland sits,ceramic sherd(s),2577520.0,1213240.0,7.14267522,47.0697934,,,LBA,True,Settlement,,LBA
+252,Attiswil,settlement(s),dryland sits,ceramic sherd(s),2612511.1,1232804.7,7.603882529,47.24604053,,,LBA,True,Settlement,,LBA
+253,Köniz,settlement(s),dryland sits,cultural layer(s) _ pit(s),2595030.0,1197220.0,7.373376756,46.92605699,,MBA,LBA,True,Settlement,,LBA
+254,Meinisberg,settlement(s),dryland sits,cultural layer(s) _ pit(s),2594354.0,1224009.0,7.364162512,47.16701851,,,LBA,True,Settlement,,LBA
+255,Ipsach,settlement(s),dryland sits,cultural layer(s) _ pit(s),2584268.0,1218278.0,7.231337728,47.11530513,,,LBA,True,Settlement,,LBA
+256,Hilterfingen,settlement(s),dryland sits,cultural layer(s) _ pit(s),2617380.0,1176210.0,7.666034936,46.73685928,,,LBA,True,Settlement,,LBA
+257,Ipsach,settlement(s),dryland sits,cultural layer(s) _ pit(s),2584400.0,1217630.0,7.233099497,47.1094796,,,LBA,True,Settlement,,LBA
+258,Pieterlen,settlement(s),dryland sits,cultural layer(s) _ occupation layer(s),2593760.0,1224500.0,7.356321272,47.17142953,,,LBA,True,Settlement,,LBA
+259,Biel,settlement(s),dryland sits,cultural layer(s) _ occupation layer(s),2584970.0,1220125.0,7.240525758,47.13193498,,,LBA,True,Settlement,,LBA
+260,Attiswil,settlement(s),dryland sits,cultural layer(s) _ occupation layer(s),2613010.0,1232930.0,7.610475936,47.24715796,,,LBA,True,Settlement,,LBA
+261,Krauchthal,settlement(s),dryland sits,cultural layer(s) _ occupation layer(s),2609550.0,1205700.0,7.564201278,47.00228726,,,LBA,True,Settlement,,LBA
+263,Burgdorf,settlement(s),dryland sits,post-hole(s),2614450.0,1211550.0,7.628815188,47.05481993,EBA,,LBA,True,Settlement,,LBA
+265,Worb,settlement(s),dryland sits,post-hole(s),2611880.0,1195790.0,7.59458,46.91310799,,MBA,LBA,True,Settlement,,LBA
+266,Muri,settlement(s),dryland sits,post-hole(s),2606040.0,1197900.0,7.51794699,46.93216605,,MBA,LBA,True,Settlement,,LBA
+267,Sutz-Lattrigen,settlement(s),dryland sits,post-hole(s),2583005.0,1216185.0,7.214775048,47.09644751,,MBA,LBA,True,Settlement,,LBA
+268,Thunstetten,settlement(s),dryland sits,post-hole(s),2623400.0,1228750.0,7.747499279,47.2092752,,MBA,LBA,True,Settlement,,LBA
+269,Herzogenbuchsee,settlement(s),dryland sits,post-hole(s),2622210.0,1228390.0,7.731774153,47.20607811,,,LBA,True,Settlement,,LBA
+270,Tschugg,settlement(s),dryland sits,post-hole(s),2572135.0,1208165.0,7.072094393,47.02393891,,,LBA,True,Settlement,,LBA
+271,Meinisberg,settlement(s),dryland sits,post-hole(s),2593144.0,1223296.0,7.348214587,47.16059366,,,LBA,True,Settlement,,LBA
+272,Münchenwiler,settlement(s),dryland sits,post-hole(s),2576050.0,1196350.0,7.124216906,46.91781571,,,LBA,True,Settlement,,LBA
+274,Lüscherz,settlement(s),lakeshore settlement,building layout,2577800.0,1210700.0,7.146486468,47.04695578,,,LBA,True,Settlement,,LBA
+275,Nidau,settlement(s),lakeshore settlement,building layout,2584440.0,1219635.0,7.233557078,47.1275152,,,LBA,True,Settlement,,LBA
+276,Inkwil,settlement(s),lakeshore settlement,ceramic sherd(s),2616985.0,1227547.0,7.662778959,47.19865009,,,LBA,True,Settlement,,LBA
+279,Thun,settlement(s),lakeshore settlement,cultural layer(s) _ occupation layer(s),2613865.0,1175215.0,7.620015135,46.72799088,,,LBA,True,Settlement,,LBA
+280,Täuffelen,settlement(s),lakeshore settlement,cultural layer(s) _ occupation layer(s),2581100.0,1213300.0,7.189803991,47.07044537,,,LBA,True,Settlement,,LBA
+281,Vinelz,settlement(s),lakeshore settlement,cultural layer(s) _ occupation layer(s),2575150.0,1209660.0,7.11167102,47.03750663,,,LBA,True,Settlement,,LBA
+282,Lüscherz,settlement(s),lakeshore settlement,cultural layer(s) _ occupation layer(s),2578000.0,1210750.0,7.149115936,47.04741222,,,LBA,True,Settlement,,LBA
+285,Gampelen,settlement(s),lakeshore settlement,pile(s),2569650.0,1203800.0,7.039700048,46.98456645,,,LBA,True,Settlement,,LBA
+286,Thun,settlement(s),lakeshore settlement,pile(s),2615165.0,1176965.0,7.63707904,46.74370468,,,LBA,True,Settlement,,LBA
+287,Biel/Bienne,settlement(s),lakeshore settlement,pile(s),2583830.0,1220020.0,7.2255038,47.13096351,,,LBA,True,Settlement,,LBA
+288,Nidau,settlement(s),lakeshore settlement,pile(s),2584450.0,1219850.0,7.23368143,47.12944932,,,LBA,True,Settlement,,LBA
+289,Mörigen,settlement(s),lakeshore settlement,pile(s),2582060.0,1215130.0,7.202369813,47.08693286,,,LBA,True,Settlement,,LBA
+290,Sutz-Lattrigen,settlement(s),lakeshore settlement,pile(s),2583030.0,1217200.0,7.215066056,47.10557794,,,LBA,True,Settlement,,LBA
+292,Orpund,settlement(s),uncertain traces of settlement,radiocarbon dat(s),2588615.0,1221060.0,7.288544929,47.14041833,,,LBA,True,Settlement,,LBA
+293,Diessbach bei Büren,settlement(s),uncertain traces of settlement,fireplace,2593520.0,1217470.0,7.353257714,47.10819361,EBA,MBA,LBA,True,Settlement,,LBA
+294,Forst-Längenbühl,settlement(s),uncertain traces of settlement,fireplace,2606880.0,1177970.0,7.528680024,46.7528813,,MBA,LBA,True,Settlement,,LBA
+295,Studen,settlement(s),uncertain traces of settlement,fireplace,2588717.0,1217711.0,7.289973799,47.11029637,,,LBA,True,Settlement,,LBA
+296,Unterseen,settlement(s),uncertain traces of settlement,fireplace,2631155.0,1170181.0,7.845854837,46.68212597,,,LBA,True,Settlement,,LBA
+297,Hagneck,settlement(s),uncertain traces of settlement,building layout,2581000.0,1210500.0,7.188605463,47.04525666,EBA,MBA,LBA,True,Settlement,,LBA
+299,Kallnach,settlement(s),uncertain traces of settlement,pit(s),2584745.0,1207875.0,7.237975343,47.02174202,EBA,MBA,LBA,True,Settlement,,LBA
+300,Oberbipp,settlement(s),uncertain traces of settlement,pit(s),2616750.0,1234390.0,7.659931482,47.26020606,EBA,MBA,LBA,True,Settlement,,LBA
+301,Lengnau,settlement(s),uncertain traces of settlement,pit(s),2595100.0,1226200.0,7.373977446,47.18673203,EBA,,LBA,True,Settlement,,LBA
+302,Büren an der Aare,settlement(s),uncertain traces of settlement,pit(s),2595550.0,1220700.0,7.379969939,47.13726399,,,LBA,True,Settlement,,LBA
+303,Attiswil,settlement(s),uncertain traces of settlement,pit(s),2612787.0,1232972.0,7.607531532,47.24754007,,,LBA,True,Settlement,,LBA
+305,Thierachern,settlement(s),uncertain traces of settlement,ceramic sherd(s) and bronze object(s),2610100.0,1176800.0,7.570797069,46.74231595,EBA,MBA,LBA,True,Settlement,,LBA
+306,Port,settlement(s),uncertain traces of settlement,ceramic sherd(s) and bronze object(s),2586750.0,1218300.0,7.264040885,47.11555766,EBA,MBA,LBA,True,Settlement,,LBA
+307,Sigriswil,settlement(s),uncertain traces of settlement,ceramic sherd(s) and bronze object(s),2623170.0,1171600.0,7.741557932,46.69521488,,,LBA,True,Settlement,,LBA
+309,"Neuveville, La",settlement(s),uncertain traces of settlement,ceramic sherd(s),2574040.0,1212661.0,7.096893972,47.06445768,EBA,MBA,LBA,True,Settlement,,LBA
+310,Aeschi,settlement(s),uncertain traces of settlement,ceramic sherd(s),2619810.0,1167470.0,7.697452557,46.65817161,EBA,MBA,LBA,True,Settlement,,LBA
+311,Utzenstorf,settlement(s),uncertain traces of settlement,ceramic sherd(s),2610900.0,1220050.0,7.582295386,47.13134418,EBA,MBA,LBA,True,Settlement,,LBA
+312,Sauge,settlement(s),uncertain traces of settlement,ceramic sherd(s),2586363.0,1224006.0,7.258768201,47.16687407,EBA,MBA,LBA,True,Settlement,,LBA
+313,Münsingen,settlement(s),uncertain traces of settlement,ceramic sherd(s),2608567.0,1192032.0,7.551020719,46.87935451,EBA,MBA,LBA,True,Settlement,,LBA
+315,Pieterlen,settlement(s),uncertain traces of settlement,ceramic sherd(s),2593520.0,1224470.0,7.353156048,47.17115735,,MBA,LBA,True,Settlement,,LBA
+316,Finsterhennen,settlement(s),uncertain traces of settlement,ceramic sherd(s),2580160.0,1208820.0,7.177625659,47.03012038,,MBA,LBA,True,Settlement,,LBA
+317,Bolligen,settlement(s),uncertain traces of settlement,ceramic sherd(s),2605240.0,1202840.0,7.50749799,46.97660887,,,LBA,True,Settlement,,LBA
+318,Spiez,settlement(s),uncertain traces of settlement,ceramic sherd(s),2616875.0,1171350.0,7.659249423,46.69315441,,,LBA,True,Settlement,,LBA
+319,Ringgenberg,settlement(s),uncertain traces of settlement,ceramic sherd(s),2634250.0,1171750.0,7.886424705,46.69608822,,,LBA,True,Settlement,,LBA
+320,Biel/Bienne,settlement(s),uncertain traces of settlement,ceramic sherd(s),2586650.0,1221574.0,7.26262587,47.14500468,,,LBA,True,Settlement,,LBA
+321,Köniz,settlement(s),uncertain traces of settlement,cultural layer(s) _ pit(s),2594070.0,1196370.0,7.360783179,46.91840307,EBA,MBA,LBA,True,Settlement,,LBA
+322,Büren an der Aare,settlement(s),uncertain traces of settlement,cultural layer(s) _ pit(s),2594720.0,1220850.0,7.369027242,47.13860702,EBA,MBA,LBA,True,Settlement,,LBA
+323,Orpund,settlement(s),uncertain traces of settlement,cultural layer(s) _ occupation layer(s),2588800.0,1220920.0,7.290987205,47.13916223,EBA,MBA,LBA,True,Settlement,,LBA
+324,Langenthal,settlement(s),uncertain traces of settlement,cultural layer(s) _ occupation layer(s),2626665.0,1231330.0,7.790748077,47.23235776,EBA,MBA,LBA,True,Settlement,,LBA
+325,Thun,settlement(s),uncertain traces of settlement,cultural layer(s) _ occupation layer(s),2614680.0,1178725.0,7.630788722,46.75954741,EBA,MBA,LBA,True,Settlement,,LBA
+326,Pieterlen,settlement(s),uncertain traces of settlement,cultural layer(s) _ occupation layer(s),2593320.0,1224470.0,7.350518012,47.17115534,,MBA,LBA,True,Settlement,,LBA
+327,Thun,settlement(s),uncertain traces of settlement,cultural layer(s) _ occupation layer(s),2613565.0,1175035.0,7.616085315,46.72637785,,MBA,LBA,True,Settlement,,LBA
+328,Spiez,settlement(s),uncertain traces of settlement,cultural layer(s) _ occupation layer(s),2614582.0,1174572.0,7.629374368,46.72219159,,,LBA,True,Settlement,,LBA
+329,Sutz-Lattrigen,settlement(s),uncertain traces of settlement,post-hole(s),2582470.0,1216170.0,7.207728759,47.09629857,EBA,MBA,LBA,True,Settlement,,LBA
+330,Sutz-Lattrigen,settlement(s),uncertain traces of settlement,post(s),2582590.0,1216930.0,7.209279956,47.10313785,,,LBA,True,Settlement,,LBA
+331,Aegerten,settlement(s),rampart_ditch system,fortification,2588550.0,1217900.0,7.287768725,47.11199351,EBA,MBA,LBA,True,Settlement,,LBA
+332,Allmendingen,settlement(s),rampart_ditch system,fortification,2606020.0,1196750.0,7.51766932,46.92182175,EBA,MBA,LBA,True,Settlement,,LBA
+333,Saanen,settlement(s),rampart_ditch system,fortification,2586085.0,1147950.0,7.257432127,46.48272393,EBA,MBA,LBA,True,Settlement,,LBA
+334,Wimmis,settlement(s),rampart_ditch system,fortification,2615750.0,1169400.0,7.644475371,46.67564066,,MBA,LBA,True,Settlement,,LBA
+335,Spiez,settlement(s),rampart_ditch system,fortification,2618480.0,1171360.0,7.680232395,46.69320198,,,LBA,True,Settlement,,LBA
